@@ -4,7 +4,7 @@ const conexion = mysql.createConnection({
   host: 'localhost',
   user: 'root',
   password: 'root',      // tu pass si tenés
-  database: 'archivosdb'
+  database: 'juvenilescentralcordobadb'
 });
 
 conexion.connect((err) => {
